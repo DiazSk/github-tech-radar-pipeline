@@ -1,0 +1,195 @@
+[
+  {
+    "repo_name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars_today": 694,
+    "stars_total": 339865,
+    "topics": [],
+    "url": "https://github.com/mattpocock/skills",
+    "readme_snippet": "<p>\n  <a href=\"https://www.aihero.dev/s/skills-newsletter\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\">\n      <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\">\n    </picture>\n  </a>\n</p>\n\n# Skills For Real Engineers\n\n[![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches lik"
+  },
+  {
+    "repo_name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "stars_today": 49,
+    "stars_total": 91133,
+    "topics": [
+      "bitcoin",
+      "c-plus-plus",
+      "p2p",
+      "cryptocurrency",
+      "cryptography"
+    ],
+    "url": "https://github.com/bitcoin/bitcoin",
+    "readme_snippet": "Bitcoin Core integration/staging tree\n=====================================\n\nhttps://bitcoincore.org\n\nFor an immediately usable, binary version of the Bitcoin Core software, see\nhttps://bitcoincore.org/en/download/.\n\nWhat is Bitcoin Core?\n---------------------\n\nBitcoin Core connects to the Bitcoin peer-to-peer network to download and fully\nvalidate blocks and transactions. It also includes a wallet and graphical user\ninterface, which can be optionally built.\n\nFurther information about Bitcoin Core is available in the [doc folder](/doc).\n\nLicense\n-------\n\nBitcoin Core is released under the terms of the MIT license. See [COPYING](COPYING) for more\ninformation or see https://opensource.org/license/MIT.\n\nDevelopment Process\n-------------------\n\nThe `master` branch is regularly built (see `doc/"
+  },
+  {
+    "repo_name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "stars_today": 231,
+    "stars_total": 17517,
+    "topics": [
+      "agents",
+      "generative-ui",
+      "ai",
+      "agent",
+      "javascript",
+      "llm",
+      "ag-ui",
+      "langchain",
+      "mastra",
+      "react"
+    ],
+    "url": "https://github.com/thesysdev/openui",
+    "readme_snippet": "<div align=\"center\">\n\n<a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img \n    src=\"./assets/banner.png\" \n    alt=\"OpenUI - The Open Standard for Generative UI\" \n    width=\"100%\" \n    style=\"cursor: pointer;\"\n  >\n</a>\n\n# OpenUI - The Open Standard for Generative UI\n\n<p align=\"center\">\n  <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a>\n  <a href=\"./LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/License-MIT-blue.svg\"></a>\n  <a href=\"https://discord.com/invite/Pbv5PsqUSv\"><img alt=\"Discord\" src=\"https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FPbv5PsqUSv%3Fwith_coun"
+  },
+  {
+    "repo_name": "andrewyng/openworker",
+    "description": null,
+    "language": "Python",
+    "stars_today": 297,
+    "stars_total": 20567,
+    "topics": [],
+    "url": "https://github.com/andrewyng/openworker",
+    "readme_snippet": "<h1 align=\"center\">OpenWorker</h1>\n\n<p align=\"center\"><strong>A Desktop App for everyday work.<br>A Harness SDK to power your AI ideas.</strong></p>\n\n<p align=\"center\"><strong><a href=\"https://openworker.com\">openworker.com</a></strong> · <a href=\"#use-the-openworker-desktop-app\">Desktop App</a> · <a href=\"#build-agentic-apps-using-openworker-harness-sdk\">Harness SDK</a> · <a href=\"https://github.com/andrewyng/openworker/issues\">Issues</a></p>\n\n<p align=\"center\"><a href=\"https://trendshift.io/repositories/91434?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-91434\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/91434/daily\" alt=\"andrewyng%2Fopenworker | Trendshift\" width=\"250\" height=\"55\"/></a><"
+  },
+  {
+    "repo_name": "Universidade-Livre/ciencia-da-computacao",
+    "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+    "language": null,
+    "stars_today": 59,
+    "stars_total": 21366,
+    "topics": [
+      "awesome-list",
+      "curriculo",
+      "cursos",
+      "brasil",
+      "computer-science",
+      "ciencia-da-computacao",
+      "hacktoberfest"
+    ],
+    "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+    "readme_snippet": "<!--\nMIT License\n\nCopyright (c) 2021 Universidade Brasileira Livre \n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICU"
+  },
+  {
+    "repo_name": "ravindu644/Droidspaces-OSS",
+    "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+    "language": "Kotlin",
+    "stars_today": 135,
+    "stars_total": 3215,
+    "topics": [
+      "android",
+      "containerization",
+      "docker",
+      "kernelsu",
+      "lxc",
+      "namespaces",
+      "rooting",
+      "droidspaces"
+    ],
+    "url": "https://github.com/ravindu644/Droidspaces-OSS",
+    "readme_snippet": "English | [简体中文](./Documentation/zh-CN/README.md)\n\n<img src=\"Documentation/resources/readme/hero.png\" alt=\"Real Linux on Android, systemd and all. Droidspaces runs full Linux distributions directly on your phone's own kernel.\" width=\"100%\">\n\n[![Latest release](https://img.shields.io/github/v/release/ravindu644/Droidspaces-OSS?label=Release&style=for-the-badge)](https://github.com/ravindu644/Droidspaces-OSS/releases/latest)\n[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](./LICENSE)\n[![Website](https://img.shields.io/badge/Website-droidspaces.org-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.droidspaces.org)\n[![Telegram channel](https://img.shields.io/badge/Telegram-Channel-2CA5E0?style=for-the-badge&logo=telegram&log"
+  },
+  {
+    "repo_name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars_today": 28,
+    "stars_total": 7349,
+    "topics": [
+      "agent",
+      "ai",
+      "cybersecurity",
+      "hacking",
+      "langchain",
+      "langgraph",
+      "llm",
+      "generative-ai",
+      "pentesting",
+      "pentest",
+      "ai-penetration-testing",
+      "autonomous-exploit-testing"
+    ],
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "readme_snippet": "[![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md)\n[![한국어](https://img.shields.io/badge/Language-한국어-red?style=for-the-badge)](README_KO.md)\n\n<div align=\"center\">\n  <img src=\"assets/logo_banner.png\" alt=\"Decepticon Logo\">\n</div>\n\n<h1 align=\"center\">Decepticon — Autonomous Red Team Agent</h1>\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<div align=\"center\">\n\n<a href=\"https://trendshift.io/repositories/15987?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-15987\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/15987\" alt=\"BitterSecurity%2FDecepticon | Trendshift\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://t"
+  },
+  {
+    "repo_name": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "stars_today": 66,
+    "stars_total": 31526,
+    "topics": [
+      "environment-variables",
+      "secret-management",
+      "secrets",
+      "security",
+      "open-source",
+      "secret-manager",
+      "postgres",
+      "security-tools",
+      "certificate-management",
+      "private-ca",
+      "pki",
+      "acme",
+      "secrets-management",
+      "vault",
+      "agents",
+      "pam",
+      "devsecops",
+      "ai-agents",
+      "kubernetes",
+      "privileged-access-management"
+    ],
+    "url": "https://github.com/Infisical/infisical",
+    "readme_snippet": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"/img/logoname-white.svg\">\n    <img width=\"300\" src=\"/img/logoname-black.svg\" alt=\"infisical\">\n  </picture>\n</h1>\n<p align=\"center\">\n  <p align=\"center\"><b>The open-source security infrastructure platform</b>: Manage secrets, certificates, keys, privileged access, and AI agent access in one platform.</p>\n</p>\n\n<h4 align=\"center\">\n  <a href=\"https://community.infisical.com/\">Community</a> |\n  <a href=\"https://infisical.com/\">Infisical Cloud</a> |\n  <a href=\"https://infisical.com/docs/self-hosting/overview\">Self-Hosting</a> |\n  <a href=\"https://infisical.com/docs/documentation/getting-started/introduction\">Docs</a> |\n  <a href=\"https://www.infisical.com\">Website</a> |\n  <a href=\"https://x.com/infisical\">X"
+  },
+  {
+    "repo_name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "stars_today": 279,
+    "stars_total": 21745,
+    "topics": [],
+    "url": "https://github.com/cursor/plugins",
+    "readme_snippet": "# Cursor plugins\n\nOfficial Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.\n\n## Plugins\n\n| `name` | Plugin | Author | Category | `description` (from marketplace) |\n|:-------|:-------|:-------|:---------|:-------------------------------------|\n| `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. |\n| `continual-learning` | [Continual Learning](continual-learning/) | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. |\n| `cursor-team-kit` | [Cursor Team Kit](cursor-team-kit/) | Eric Zakariasson | Developer To"
+  },
+  {
+    "repo_name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "language": "TypeScript",
+    "stars_today": 158,
+    "stars_total": 60724,
+    "topics": [
+      "mcp-server",
+      "puppeteer",
+      "chrome-devtools",
+      "browser",
+      "chrome",
+      "debugging",
+      "devtools",
+      "mcp"
+    ],
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "readme_snippet": "# Chrome DevTools for agents\n\n[![npm chrome-devtools-mcp package](https://img.shields.io/npm/v/chrome-devtools-mcp.svg)](https://npmjs.org/package/chrome-devtools-mcp)\n\nChrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot)\ncontrol and inspect a live Chrome browser. It is available as a\nModel-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI\ncoding assistant access to the full power of Chrome DevTools for reliable\nautomation, in-depth debugging, and performance analysis.\n\n[Tool reference][tool-reference] | [CLI][cli] | [Skills][skills] | [Changelog][changelog] | [Contributing][contributing] | [Troubleshooting][troubleshooting] | [Design Principles][design-principles]\n\n## Key features\n\n- **Get performance"
+  },
+  {
+    "repo_name": "TauricResearch/TradingAgents",
+    "description": "TradingAgents: Towards Agentic Finance Research",
+    "language": "TypeScript",
+    "stars_today": 215,
+    "stars_total": 125341,
+    "topics": [
+      "agent",
+      "finance",
+      "llm",
+      "multiagent",
+      "trading"
+    ],
+    "url": "https://github.com/TauricResearch/TradingAgents",
+    "readme_snippet": "<p align=\"center\">\n  <a href=\"https://tauric.ai/\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/tauric-logo-dark.svg\">\n      <img src=\"assets/tauric-logo.svg\" alt=\"Tauric Research\" width=\"60%\">\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://arxiv.org/abs/2412.20138\"><img alt=\"arXiv\" src=\"https://img.shields.io/badge/arXiv-2412.20138-B31B1B?logo=arxiv\"/></a>\n  <a href=\"https://x.com/TauricResearch\"><img alt=\"X\" src=\"https://img.shields.io/badge/X-TauricResearch-white?logo=x&amp;logoColor=white\"/></a>\n  <a href=\"https://github.com/TauricResearch/\"><img alt=\"GitHub\" src=\"https://img.shields.io/badge/GitHub-TauricResearch-14C290?logo=github&amp;logoColor=white\"/></a>\n  <a href=\"https://www.youtube.com/@TauricResearch\"><img alt=\"YouTube\" src"
+  }
+]
