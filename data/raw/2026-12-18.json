@@ -1,0 +1,209 @@
+[
+  {
+    "repo_name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars_today": 1248,
+    "stars_total": 11518,
+    "topics": [],
+    "url": "https://github.com/openai/plugins",
+    "readme_snippet": "# Plugins\n\nThis repository contains a curated collection of Codex plugin examples.\n\nEach plugin lives under `plugins/<name>/` with a required\n`.codex-plugin/plugin.json` manifest and optional companion surfaces such as\n`skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`,\n`hooks.json`, `assets/`, and other supporting files.\n\nThe default marketplace lives at `.agents/plugins/marketplace.json` and points\nat the standard `plugins/` directory. API key login users have a separate\nmarketplace at `.agents/plugins/api_marketplace.json`.\n\nHighlighted richer examples in this repo include:\n\n- `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules\n- `plugins/notion` for planning, research, meetings, and knowledge capture\n- `plugins/build-ios-apps` fo"
+  },
+  {
+    "repo_name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars_today": 1347,
+    "stars_total": 351139,
+    "topics": [],
+    "url": "https://github.com/mattpocock/skills",
+    "readme_snippet": "<p>\n  <a href=\"https://www.aihero.dev/s/skills-newsletter\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\">\n      <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\">\n    </picture>\n  </a>\n</p>\n\n# Skills For Real Engineers\n\n[![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches lik"
+  },
+  {
+    "repo_name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars_today": 1265,
+    "stars_total": 72785,
+    "topics": [
+      "claude-ai",
+      "claude-code",
+      "best-practices",
+      "claude",
+      "claude-code-best-practices",
+      "agentic-engineering",
+      "anthropic",
+      "claude-code-agents",
+      "claude-code-commands",
+      "claude-code-skills",
+      "vibe-coding",
+      "boris",
+      "agentic-ai",
+      "agentic-coding",
+      "agentic-workflow",
+      "ai",
+      "context-engineering",
+      "pakistan",
+      "pakistani-developer",
+      "ai-agents"
+    ],
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "readme_snippet": "# claude-code-best-practice\nfrom vibe coding to agentic engineering - practice makes claude perfect\n\n![updated with Claude Code](https://img.shields.io/badge/updated_with_Claude_Code-Dec%2018%2C%202026%209%3A39%20AM%20PKT-white?style=flat&labelColor=555) <a href=\"https://github.com/shanraisshan/claude-code-best-practice/stargazers\"><img src=\"https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat&label=%E2%98%85&labelColor=555&color=white\" alt=\"GitHub Stars\"></a><br>\n\n[![Best Practice](!/tags/best-practice.svg)](best-practice/) [![Implemented](!/tags/implemented.svg)](implementation/) [![Orchestration Workflow](!/tags/orchestration-workflow.svg)](orchestration-workflow/orchestration-workflow.md) [![Claude](!/tags/claude.svg)](https://code.claude.com/docs) [![B"
+  },
+  {
+    "repo_name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars_today": 265,
+    "stars_total": 6158,
+    "topics": [
+      "gemini",
+      "gemini-api",
+      "skills"
+    ],
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "readme_snippet": "# Gemini API skills\n\nA library of skills for the Gemini API, SDK and model interactions.\n\n## About\n\nLLMs have fixed knowledge, being trained at a specific point in time. Software\ndev is fast paced and changes often, where new libraries are launched every day\nand best practices evolve quickly.\n\nThis leaves a knowledge gap that language models can't solve on their own. For\nexample, models don't know about themselves when they're trained, and they\naren't necessarily aware of subtle changes in best practices (like [thought\ncirculation](https://aistudio.google.com/docs/thought-signatures.md)) or SDK\nchanges.\n\n[Skills](https://agentskills.io/) are a lightweight technique for adding\nrelevant context to your agents. This repo contains skills related to building\napps powered by the Gemini API.\n\n###"
+  },
+  {
+    "repo_name": "danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "language": "Rust",
+    "stars_today": 670,
+    "stars_total": 3122,
+    "topics": [
+      "artcraft",
+      "gpui",
+      "ms-teams",
+      "rust"
+    ],
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "readme_snippet": "<div align=\"center\">\n\n<img src=\"crates/app/assets/icon/teams-fast-256.png\" alt=\"Rusty Teams logo\" width=\"112\">\n\n# Rusty Teams\n\n**A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in.**\n\n[![Rust](https://img.shields.io/badge/Rust-2024-dea584?logo=rust&logoColor=white)](https://www.rust-lang.org/)\n[![GPUI](https://img.shields.io/badge/UI-GPUI-c4642d)](https://www.gpui.rs/)\n[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-3b3b3b)](#platforms)\n[![License: MIT](https://img.shields.io/badge/license-MIT-2ea043)](LICENSE)\n[![Discord](https://img.shields.io/badge/chat-Discord-5865f2?logo=discord&logoColor=white)](https://discord.gg/SPQQp3DCH)\n\n[Install](#install) · [Features](#features) · [How it works](#how-it-works)"
+  },
+  {
+    "repo_name": "gofiber/fiber",
+    "description": "⚡️ Express inspired web framework written in Go",
+    "language": "Go",
+    "stars_today": 385,
+    "stars_total": 41029,
+    "topics": [
+      "go",
+      "golang",
+      "fiber",
+      "web",
+      "fast",
+      "flexible",
+      "friendly",
+      "rest-api",
+      "performance",
+      "nodejs",
+      "express",
+      "framework",
+      "expressjs",
+      "hacktoberfest",
+      "hacktoberfest2020"
+    ],
+    "url": "https://github.com/gofiber/fiber",
+    "readme_snippet": "<h1 align=\"center\">\n  <a href=\"https://gofiber.io\">\n    <picture>\n      <source height=\"125\" media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/gofiber/docs/master/static/img/logo-dark.svg\">\n      <img height=\"125\" alt=\"Fiber\" src=\"https://raw.githubusercontent.com/gofiber/docs/master/static/img/logo.svg\">\n    </picture>\n  </a>\n  <br>\n  <a href=\"https://pkg.go.dev/github.com/gofiber/fiber/v3#pkg-overview\">\n    <img src=\"https://img.shields.io/badge/%F0%9F%93%9A%20godoc-pkg-00ACD7.svg?color=00ACD7&style=flat-square\">\n  </a>\n  <a href=\"https://goreportcard.com/report/github.com/gofiber/fiber/v3\">\n    <img src=\"https://img.shields.io/badge/%F0%9F%93%9D%20goreport-A%2B-75C46B?style=flat-square\">\n  </a>\n  <a href=\"https://codecov.io/gh/gofiber/fiber\" >\n   <img alt=\"C"
+  },
+  {
+    "repo_name": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "stars_today": 218,
+    "stars_total": 65494,
+    "topics": [
+      "driver-assistance-systems",
+      "robotics",
+      "advanced-driver-assistance-systems"
+    ],
+    "url": "https://github.com/commaai/openpilot",
+    "readme_snippet": "<div align=\"center\" style=\"text-align: center;\">\n\n<h1>openpilot</h1>\n\n<p>\n  <b>openpilot is an operating system for robotics.</b>\n  <br>\n  Currently, it upgrades the driver assistance system in 325+ supported cars.\n</p>\n\n<h3>\n  <a href=\"https://docs.comma.ai\">Docs</a>\n  <span> · </span>\n  <a href=\"https://docs.comma.ai/contributing/roadmap/\">Roadmap</a>\n  <span> · </span>\n  <a href=\"https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md\">Contribute</a>\n  <span> · </span>\n  <a href=\"https://discord.comma.ai\">Community</a>\n  <span> · </span>\n  <a href=\"https://comma.ai/shop\">Try it on a comma four</a>\n</h3>\n\nQuick start: `bash <(curl -fsSL openpilot.comma.ai)`\n\n[![openpilot tests](https://github.com/commaai/openpilot/actions/workflows/tests.yaml/badge.svg)](https://github.com/"
+  },
+  {
+    "repo_name": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "stars_today": 369,
+    "stars_total": 40889,
+    "topics": [
+      "security",
+      "security-tools",
+      "docker",
+      "containers",
+      "vulnerability-scanners",
+      "vulnerability-detection",
+      "vulnerability",
+      "golang",
+      "go",
+      "kubernetes",
+      "hacktoberfest",
+      "devsecops",
+      "misconfiguration",
+      "infrastructure-as-code",
+      "iac"
+    ],
+    "url": "https://github.com/aquasecurity/trivy",
+    "readme_snippet": "<div align=\"center\">\n<img src=\"docs/imgs/logo.png\" width=\"200\">\n\n[![GitHub Release][release-img]][release]\n[![Test][test-img]][test]\n[![Go Report Card][go-report-img]][go-report]\n[![License: Apache-2.0][license-img]][license]\n[![GitHub Downloads][github-downloads-img]][release]\n![Docker Pulls][docker-pulls]\n\n[📖 Documentation][docs]\n</div>\n\nTrivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner.\nTrivy has *scanners* that look for security issues, and *targets* where it can find those issues.\n\nTargets (what Trivy can scan):\n\n- Container Image\n- Filesystem\n- Git Repository (remote)\n- Virtual Machine Image\n- Kubernetes\n\nScanners (what Trivy can find there):\n\n- OS packages and software dependencies in use (SBOM)\n- Known vulnerabilities (CVEs)\n- IaC issues and m"
+  },
+  {
+    "repo_name": "Zaneris/passenger",
+    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+    "language": "C#",
+    "stars_today": 386,
+    "stars_total": 2209,
+    "topics": [
+      "avalonia",
+      "csharp",
+      "debugger",
+      "dotnet",
+      "ide",
+      "mcp",
+      "profiler",
+      "roslyn"
+    ],
+    "url": "https://github.com/Zaneris/passenger",
+    "readme_snippet": "# Passenger\n\n**Debugger, profiler and Hot Reload, built in.** The free IDE for C# and .NET: step back from any stop through what led\nto it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your\ndatabases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your\ncoding agent can use all of it too. Built on .NET 11, it reads C# 15 and steps runtime async as written\n([.NET 11](#net-11-and-c-15)). Free and open source under MIT, for Windows, macOS and Linux ([installing](#installing)),\nin English and ten more languages ([your language](#in-your-language)).\n\n<p align=\"center\">\n  <a href=\"https://passenger-ide.net\">Website</a> •\n  <a href=\"https://passenger-ide.net/#download\">Download</a> •\n "
+  },
+  {
+    "repo_name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars_today": 1419,
+    "stars_total": 19399,
+    "topics": [
+      "agent",
+      "ai",
+      "cybersecurity",
+      "hacking",
+      "langchain",
+      "langgraph",
+      "llm",
+      "generative-ai",
+      "pentesting",
+      "pentest",
+      "ai-penetration-testing",
+      "autonomous-exploit-testing"
+    ],
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "readme_snippet": "<a href=\"README.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/>\n  </picture>\n</a>\n<a href=\"README_KO.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge\" alt=\"한국어\"/>\n  </picture>\n</a>\n\n<div align=\"center\">\n  <img src=\"assets/logo_banner.png\" alt=\"Decepticon Logo\">\n</div>\n\n<h1 align=\"center\">Decepticon — Autonomous Red Team Agent</h1>\n\n> **What you can install:** The [latest final "
+  },
+  {
+    "repo_name": "obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars_today": 571,
+    "stars_total": 339939,
+    "topics": [
+      "ai",
+      "brainstorming",
+      "coding",
+      "obra",
+      "sdlc",
+      "skills",
+      "superpowers",
+      "subagent-driven-development"
+    ],
+    "url": "https://github.com/obra/superpowers",
+    "readme_snippet": "# Superpowers\n\nSuperpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n\n## Table of Contents\n\n- [How it works](#how-it-works)\n- [Commercial Services](#commercial-services)\n- [Getting Started](#installation)\n  - [Claude Code](#claude-code)\n  - [Antigravity](#antigravity)\n  - [Codex App](#codex-app)\n  - [Codex CLI](#codex-cli)\n  - [Cursor](#cursor)\n  - [Devin CLI](#devin-cli)\n  - [Factory Droid](#factory-droid)\n  - [Gemini CLI](#gemini-cli)\n  - [GitHub Copilot CLI](#github-copilot-cli)\n  - [Grok Build CLI](#grok-build-cli)\n  - [Kimi Code](#kimi-code)\n  - [OpenCode](#opencode)\n  - [Pi](#pi)\n  - [Qwen Code](#qwen-code)\n  - [Hermes Agent](#hermes-agent)\n  - [M"
+  }
+]
