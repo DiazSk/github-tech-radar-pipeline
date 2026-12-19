@@ -1,0 +1,237 @@
+[
+  {
+    "repo_name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars_today": 1243,
+    "stars_total": 352255,
+    "topics": [],
+    "url": "https://github.com/mattpocock/skills",
+    "readme_snippet": "<p>\n  <a href=\"https://www.aihero.dev/s/skills-newsletter\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\">\n      <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\">\n    </picture>\n  </a>\n</p>\n\n# Skills For Real Engineers\n\n[![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches lik"
+  },
+  {
+    "repo_name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars_today": 677,
+    "stars_total": 4256,
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "launch-video",
+      "motion-design",
+      "remotion"
+    ],
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "readme_snippet": "<h1 align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4\">\n    <img src=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif\" alt=\"Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.\" width=\"752\">\n  </a>\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4\"><b>Watch with sound</b></a> · 60 seconds · 1080p60 ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.en.vtt\">Captions</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.credits.md\">Credits</a>\n</p>\n\n**Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a lau"
+  },
+  {
+    "repo_name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars_today": 1136,
+    "stars_total": 12083,
+    "topics": [],
+    "url": "https://github.com/openai/plugins",
+    "readme_snippet": "# Plugins\n\nThis repository contains a curated collection of Codex plugin examples.\n\nEach plugin lives under `plugins/<name>/` with a required\n`.codex-plugin/plugin.json` manifest and optional companion surfaces such as\n`skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`,\n`hooks.json`, `assets/`, and other supporting files.\n\nThe default marketplace lives at `.agents/plugins/marketplace.json` and points\nat the standard `plugins/` directory. API key login users have a separate\nmarketplace at `.agents/plugins/api_marketplace.json`.\n\nHighlighted richer examples in this repo include:\n\n- `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules\n- `plugins/notion` for planning, research, meetings, and knowledge capture\n- `plugins/build-ios-apps` fo"
+  },
+  {
+    "repo_name": "php/php-src",
+    "description": "The PHP Interpreter",
+    "language": "C",
+    "stars_today": 24,
+    "stars_total": 42005,
+    "topics": [],
+    "url": "https://github.com/php/php-src",
+    "readme_snippet": "<div align=\"center\">\n    <a href=\"https://www.php.net\">\n        <img\n            alt=\"PHP\"\n            src=\"https://www.php.net/images/logos/new-php-logo.svg\"\n            width=\"150\">\n    </a>\n</div>\n\n# The PHP Interpreter\n\nPHP is a popular general-purpose scripting language that is especially suited to\nweb development. Fast, flexible and pragmatic, PHP powers everything from your\nblog to the most popular websites in the world.\n\nPHP is distributed under the [Modified BSD License](LICENSE)\n(SPDX-License-Identifier: `BSD-3-Clause`).\n\n[![Test](https://github.com/php/php-src/actions/workflows/test.yml/badge.svg)](https://github.com/php/php-src/actions/workflows/test.yml)\n[![Fuzzing Status](https://oss-fuzz-build-logs.storage.googleapis.com/badges/php.svg)](https://issues.oss-fuzz.com/issues?q="
+  },
+  {
+    "repo_name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars_today": 718,
+    "stars_total": 6667,
+    "topics": [
+      "gemini",
+      "gemini-api",
+      "skills"
+    ],
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "readme_snippet": "# Gemini API skills\n\nA library of skills for the Gemini API, SDK and model interactions.\n\n## About\n\nLLMs have fixed knowledge, being trained at a specific point in time. Software\ndev is fast paced and changes often, where new libraries are launched every day\nand best practices evolve quickly.\n\nThis leaves a knowledge gap that language models can't solve on their own. For\nexample, models don't know about themselves when they're trained, and they\naren't necessarily aware of subtle changes in best practices (like [thought\ncirculation](https://aistudio.google.com/docs/thought-signatures.md)) or SDK\nchanges.\n\n[Skills](https://agentskills.io/) are a lightweight technique for adding\nrelevant context to your agents. This repo contains skills related to building\napps powered by the Gemini API.\n\n###"
+  },
+  {
+    "repo_name": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "stars_today": 719,
+    "stars_total": 65899,
+    "topics": [
+      "driver-assistance-systems",
+      "robotics",
+      "advanced-driver-assistance-systems"
+    ],
+    "url": "https://github.com/commaai/openpilot",
+    "readme_snippet": "<div align=\"center\" style=\"text-align: center;\">\n\n<h1>openpilot</h1>\n\n<p>\n  <b>openpilot is an operating system for robotics.</b>\n  <br>\n  Currently, it upgrades the driver assistance system in 325+ supported cars.\n</p>\n\n<h3>\n  <a href=\"https://docs.comma.ai\">Docs</a>\n  <span> · </span>\n  <a href=\"https://docs.comma.ai/contributing/roadmap/\">Roadmap</a>\n  <span> · </span>\n  <a href=\"https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md\">Contribute</a>\n  <span> · </span>\n  <a href=\"https://discord.comma.ai\">Community</a>\n  <span> · </span>\n  <a href=\"https://comma.ai/shop\">Try it on a comma four</a>\n</h3>\n\nQuick start: `bash <(curl -fsSL openpilot.comma.ai)`\n\n[![openpilot tests](https://github.com/commaai/openpilot/actions/workflows/tests.yaml/badge.svg)](https://github.com/"
+  },
+  {
+    "repo_name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars_today": 1184,
+    "stars_total": 73733,
+    "topics": [
+      "claude-ai",
+      "claude-code",
+      "best-practices",
+      "claude",
+      "claude-code-best-practices",
+      "agentic-engineering",
+      "anthropic",
+      "claude-code-agents",
+      "claude-code-commands",
+      "claude-code-skills",
+      "vibe-coding",
+      "boris",
+      "agentic-ai",
+      "agentic-coding",
+      "agentic-workflow",
+      "ai",
+      "context-engineering",
+      "pakistan",
+      "pakistani-developer",
+      "ai-agents"
+    ],
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "readme_snippet": "# claude-code-best-practice\nfrom vibe coding to agentic engineering - practice makes claude perfect\n\n![updated with Claude Code](https://img.shields.io/badge/updated_with_Claude_Code-Dec%2019%2C%202026%209%3A36%20AM%20PKT-white?style=flat&labelColor=555) <a href=\"https://github.com/shanraisshan/claude-code-best-practice/stargazers\"><img src=\"https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat&label=%E2%98%85&labelColor=555&color=white\" alt=\"GitHub Stars\"></a><br>\n\n[![Best Practice](!/tags/best-practice.svg)](best-practice/) [![Implemented](!/tags/implemented.svg)](implementation/) [![Orchestration Workflow](!/tags/orchestration-workflow.svg)](orchestration-workflow/orchestration-workflow.md) [![Claude](!/tags/claude.svg)](https://code.claude.com/docs) [![B"
+  },
+  {
+    "repo_name": "obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars_today": 712,
+    "stars_total": 340529,
+    "topics": [
+      "ai",
+      "brainstorming",
+      "coding",
+      "obra",
+      "sdlc",
+      "skills",
+      "superpowers",
+      "subagent-driven-development"
+    ],
+    "url": "https://github.com/obra/superpowers",
+    "readme_snippet": "# Superpowers\n\nSuperpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n\n## Table of Contents\n\n- [How it works](#how-it-works)\n- [Commercial Services](#commercial-services)\n- [Getting Started](#installation)\n  - [Claude Code](#claude-code)\n  - [Antigravity](#antigravity)\n  - [Codex App](#codex-app)\n  - [Codex CLI](#codex-cli)\n  - [Cursor](#cursor)\n  - [Devin CLI](#devin-cli)\n  - [Factory Droid](#factory-droid)\n  - [Gemini CLI](#gemini-cli)\n  - [GitHub Copilot CLI](#github-copilot-cli)\n  - [Grok Build CLI](#grok-build-cli)\n  - [Kimi Code](#kimi-code)\n  - [OpenCode](#opencode)\n  - [Pi](#pi)\n  - [Qwen Code](#qwen-code)\n  - [Hermes Agent](#hermes-agent)\n  - [M"
+  },
+  {
+    "repo_name": "unitycatalog/unitycatalog",
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "language": "Java",
+    "stars_today": 68,
+    "stars_total": 4097,
+    "topics": [
+      "apache-iceberg",
+      "apache-spark",
+      "catalog-managed-tables",
+      "delta-lake",
+      "iceberg-rest-catalog",
+      "unity-catalog"
+    ],
+    "url": "https://github.com/unitycatalog/unitycatalog",
+    "readme_snippet": "<img src=\"./docs/assets/images/uc-logo.png\" width=\"600px\" />\n\n# Unity Catalog: Open, Multimodal Catalog for Data, AI & Context\n\nUnity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents.\n\n- **Unified catalog** for data and AI - Govern, audit and secure tabular data, unstructured assets, agents, MCPs and AI assets with a single interface.\n- **Unity Ontology ([prototype](https://github.com/unitycatalog/unitycatalog/blob/ontology/docs/usage/ontology.md), coming in 1.0)** - An open, governed context layer for AI agents and people—combining curated business definitions (Pages), synced external knowledge (Snippets), Domains, RDF/OWL interchange, and a built-in MCP endpoint.\n- **Open source API and implementation** - OpenAPI spec and OSS implementati"
+  },
+  {
+    "repo_name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars_today": 24,
+    "stars_total": 10673,
+    "topics": [
+      "local-first",
+      "notetaking",
+      "open-source",
+      "rust",
+      "typescript",
+      "ai-notetaker",
+      "byok",
+      "gpui",
+      "mcp",
+      "meeting-notes",
+      "privacy",
+      "sqlite",
+      "whisper"
+    ],
+    "url": "https://github.com/fastrepl/anarlog",
+    "readme_snippet": "<div align=\"center\">\n\n<img width=\"110\" src=\"apps/desktop-gpui/packaging/icons/stable/128x128@2x.png\" alt=\"anarlog icon\" />\n\n<h1>anarlog</h1>\n\n<p><b>The local-first, open-source AI notepad for meetings.</b></p>\n\n<p>\n    <a href=\"https://anarlog.so\">Website</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/download\">Download</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://docs.anarlog.so\">Docs</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/eu\">EU &amp; GDPR</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/security\">Security</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/discord\">Discord</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://www.reddit.com/r/anarlog/\">r/anarlog</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://x.com/anarlogapp\">@anarlogapp</a>\n  </p>\n\n<p>\n    <a href=\"https://"
+  },
+  {
+    "repo_name": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "stars_today": 323,
+    "stars_total": 41147,
+    "topics": [
+      "security",
+      "security-tools",
+      "docker",
+      "containers",
+      "vulnerability-scanners",
+      "vulnerability-detection",
+      "vulnerability",
+      "golang",
+      "go",
+      "kubernetes",
+      "hacktoberfest",
+      "devsecops",
+      "misconfiguration",
+      "infrastructure-as-code",
+      "iac"
+    ],
+    "url": "https://github.com/aquasecurity/trivy",
+    "readme_snippet": "<div align=\"center\">\n<img src=\"docs/imgs/logo.png\" width=\"200\">\n\n[![GitHub Release][release-img]][release]\n[![Test][test-img]][test]\n[![Go Report Card][go-report-img]][go-report]\n[![License: Apache-2.0][license-img]][license]\n[![GitHub Downloads][github-downloads-img]][release]\n![Docker Pulls][docker-pulls]\n\n[📖 Documentation][docs]\n</div>\n\nTrivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner.\nTrivy has *scanners* that look for security issues, and *targets* where it can find those issues.\n\nTargets (what Trivy can scan):\n\n- Container Image\n- Filesystem\n- Git Repository (remote)\n- Virtual Machine Image\n- Kubernetes\n\nScanners (what Trivy can find there):\n\n- OS packages and software dependencies in use (SBOM)\n- Known vulnerabilities (CVEs)\n- IaC issues and m"
+  },
+  {
+    "repo_name": "vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "language": "Python",
+    "stars_today": 22,
+    "stars_total": 3528,
+    "topics": [
+      "inference",
+      "llm",
+      "llm-serving",
+      "llmops",
+      "mlops",
+      "model-serving",
+      "transformer",
+      "vllm"
+    ],
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "readme_snippet": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/vllm-project/vllm-ascend/main/docs/source/logos/vllm-ascend-logo-text-dark.png\">\n    <img alt=\"vllm-ascend\" src=\"https://raw.githubusercontent.com/vllm-project/vllm-ascend/main/docs/source/logos/vllm-ascend-logo-text-light.png\" width=55%>\n  </picture>\n</p>\n\n<h3 align=\"center\">\nvLLM Ascend Plugin\n</h3>\n\n<div align=\"center\">\n\n[![DeepWiki](https://img.shields.io/badge/DeepWiki-Ask_AI-_.svg?style=flat&color=0052D9&labelColor=000000&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAyCAYAAAAnWDnqAAAAAXNSR0IArs4c6QAAA05JREFUaEPtmUtyEzEQhtWTQyQLHNak2AB7ZnyXZMEjXMGeK/AIi+QuHrMnbChYY7MIh8g01fJoopFb0uhhEqqcbWTp06/uv1saEDv4O3n3dV60RfP947Mm9/SQc0ICFQgzfc4CYZoTPAswgSJCCUJUnAA"
+  },
+  {
+    "repo_name": "NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "language": "Python",
+    "stars_today": 38,
+    "stars_total": 3870,
+    "topics": [
+      "deep-learning",
+      "machine-learning",
+      "nvidia-gpu",
+      "physics",
+      "pytorch",
+      "nvidia-warp",
+      "cfd",
+      "pde",
+      "physics-ai",
+      "scientific-machine-learning",
+      "sciml",
+      "weather",
+      "structural-engineering"
+    ],
+    "url": "https://github.com/NVIDIA/physicsnemo",
+    "readme_snippet": "<!-- markdownlint-disable MD002 MD013 MD033 MD041 -->\n<h1 align=\"center\">NVIDIA PhysicsNeMo</h1>\n\n<p align=\"center\">\n  <strong>Build, train, and scale physics AI models with PyTorch.</strong>\n</p>\n\n<div align=\"center\">\n  <a href=\"https://pypi.org/project/nvidia-physicsnemo/\"><img alt=\"PyPI\" src=\"https://img.shields.io/pypi/v/nvidia-physicsnemo?label=PyPI&style=flat-square\"></a>\n  <a href=\"https://pepy.tech/projects/nvidia-physicsnemo\"><img alt=\"PyPI downloads\" src=\"https://api.pepy.tech/badge/nvidia-physicsnemo/month\"></a>\n  <a href=\"https://docs.nvidia.com/physicsnemo/latest/\"><img alt=\"Documentation\" src=\"https://img.shields.io/badge/docs-latest-76B900?style=flat-square\"></a>\n  <a href=\"https://github.com/NVIDIA/physicsnemo/actions/workflows/install-ci.yml\"><img alt=\"Install CI\" src=\"htt"
+  }
+]
