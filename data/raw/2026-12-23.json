@@ -1,0 +1,367 @@
+[
+  {
+    "repo_name": "NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "language": "Python",
+    "stars_today": 2518,
+    "stars_total": 9511,
+    "topics": [],
+    "url": "https://github.com/NVIDIA/NOCA",
+    "readme_snippet": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/readme/noca-dark.svg\">\n    <img src=\"docs/readme/noca-light.svg\" width=\"820\" alt=\"NVIDIA-Labs Open Computer Agent (NOCA)\">\n  </picture>\n</p>\n\n<h3 align=\"center\">Run AI agents across multiple desktops from one terminal.</h3>\n\n<p align=\"center\">\n  <a href=\"https://github.com/NVIDIA\"><img src=\"docs/readme/nvidia.svg\" alt=\"NVIDIA\"></a>\n  <a href=\"https://arxiv.org/abs/2612.29645\"><img src=\"docs/readme/arxiv.svg\" alt=\"arXiv 2612.29645\"></a>\n  <a href=\"https://arxiv.org/pdf/2612.29645\"><img src=\"docs/readme/paper.svg\" alt=\"NOCA paper (PDF)\"></a>\n  <a href=\"https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope\"><img src=\"docs/readme/blog.svg\" alt=\"Blog NVIDIA\"></"
+  },
+  {
+    "repo_name": "google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "language": "Python",
+    "stars_today": 2312,
+    "stars_total": 8489,
+    "topics": [
+      "3dmm",
+      "gnm",
+      "parametric-model",
+      "digital-human"
+    ],
+    "url": "https://github.com/google/GNM",
+    "readme_snippet": "<h1 align=\"center\">GNM: Generative aNthropometric Model and Ecosystem</h1>\n\n<h3 align=\"center\">\n  [ <a href=\"https://google.github.io/GNM/\">🌐 Project Webpage</a> ]\n</h3>\n\n![GNM Teaser Image](assets/readme/gnm_logo.png)\n\nWelcome to the **GNM Ecosystem** repository. GNM - pronounced as genome\n(/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most\naccurate and complete 3D parametric human model.\n\n3D Morphable Models (3DMMs) are widely used across computer vision, computer\ngraphics, and generative AI for representing human geometry and appearance. GNM\nintroduces a state-of-the-art family of parametric statistical human models and\nits associated perception stack.\n\nOur roadmap includes releasing a comprehensive suite of statistical models\ncomplemented by perception and analysis"
+  },
+  {
+    "repo_name": "deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "language": "C++",
+    "stars_today": 568,
+    "stars_total": 12287,
+    "topics": [
+      "distributed-file-system",
+      "kvcache",
+      "rdma",
+      "ai-infra",
+      "erasure-coding"
+    ],
+    "url": "https://github.com/deepseek-ai/3FS",
+    "readme_snippet": "# Fire-Flyer File System (3FS)\n\n[![License](https://img.shields.io/badge/LICENSE-MIT-blue.svg)](LICENSE)\n[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](docs/3fs_paper.pdf)\n\n> [!NOTE]\n> Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **[KVCache client](src/client/kvcache/lib/README.md)**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.\n\nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS"
+  },
+  {
+    "repo_name": "google/skills",
+    "description": "Agent Skills for Google products and technologies",
+    "language": "Python",
+    "stars_today": 117,
+    "stars_total": 26852,
+    "topics": [
+      "google",
+      "googlecloud",
+      "skills"
+    ],
+    "url": "https://github.com/google/skills",
+    "readme_snippet": "# Agent Skills\n\n[![Install via skills.sh](https://img.shields.io/badge/skills.sh-install-green)](https://skills.sh/google/skills)\n\nThis repository contains [Agent Skills](https://agentskills.io/home) for Google\nproducts and technologies, including [Google Cloud](https://cloud.google.com).\n\n## Installation\n\n```bash\nnpx skills add google/skills\n```\n\nWhen prompted, select specific skills or all skills, the target agents to\nconfigure, and the installation scope (project or global).\n\nIf `npx` is not available in your environment, install\n[Node.js](https://nodejs.org/en/download), which includes `npm` and `npx`.\n\n## Updating Skills\n\nTo update previously installed skills to the latest versions, run the following\ncommand.\n\n```bash\nnpx skills update\n```\n\nThis command gives you an option to also rem"
+  },
+  {
+    "repo_name": "sickn33/agentic-awesome-skills",
+    "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "stars_today": 828,
+    "stars_total": 54350,
+    "topics": [
+      "agentic-skills",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "mcp",
+      "ai-workflows",
+      "codex-cli",
+      "developer-tools",
+      "gemini-cli",
+      "skill-library",
+      "agent-skills",
+      "ai-agent-skills",
+      "antigravity-skills",
+      "claude-code-skills",
+      "codex-skills",
+      "cursor-skills",
+      "gemini-skills",
+      "ai-coding",
+      "cursor",
+      "kiro"
+    ],
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "readme_snippet": "<!-- registry-sync: version=23.1.0; skills=3913; stars=54158; updated_at=2026-12-22T18:16:44+00:00 -->\n# Agentic Awesome Skills | AI Skills & AAS Core\n\n<a href=\"https://www.star-history.com/sickn33/agentic-awesome-skills\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank&amp;theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /><img width=\"32.25%\" alt=\"Agentic Awesome Skills global rank on Star History\" src=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /></picture></a>&#8201;<a href=\"assets/trending-global-2026-12-21.png\"><picture><source media=\"(prefers"
+  },
+  {
+    "repo_name": "HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "language": "Python",
+    "stars_today": 838,
+    "stars_total": 42658,
+    "topics": [
+      "backtesting",
+      "multi-agent",
+      "quantitative-finance",
+      "trading",
+      "ai-agent",
+      "algorithmic-trading",
+      "fintech",
+      "llm",
+      "mcp",
+      "python"
+    ],
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "readme_snippet": "<p align=\"center\">\n  <b>English</b> | <a href=\"README_zh.md\">中文</a> | <a href=\"README_ja.md\">日本語</a> | <a href=\"README_ko.md\">한국어</a> | <a href=\"README_ar.md\">العربية</a> | <a href=\"README_es.md\">Español</a> | <a href=\"README_id.md\">Bahasa Indonesia</a>\n</p>\n\n<p align=\"center\">\n  <img src=\"assets/icon.png\" width=\"120\" alt=\"Vibe-Trading Logo\"/>\n</p>\n\n<h1 align=\"center\">Vibe-Trading: Your Personal Trading Agent</h1>\n\n<p align=\"center\">\n  <b>One Command to Empower Your Agent with Comprehensive Trading Capabilities</b>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://arxiv.org/abs/2611.24845\"><b>📄 Read the Technical Report</b>&nbsp; <img src=\"https://img.shields.io/badge/arXiv-2611.24845-B31B1B?style=flat&amp;logo=arxiv&amp;logoColor=white\" alt=\"arXiv: 2611.24845\"></a>\n</p>\n\n<p align=\"center\">\n  <a"
+  },
+  {
+    "repo_name": "NVIDIA/garak",
+    "description": "the LLM vulnerability scanner",
+    "language": "Python",
+    "stars_today": 1025,
+    "stars_total": 12648,
+    "topics": [
+      "ai",
+      "llm-evaluation",
+      "llm-security",
+      "security-scanners",
+      "vulnerability-assessment"
+    ],
+    "url": "https://github.com/NVIDIA/garak",
+    "readme_snippet": "# garak, LLM vulnerability scanner\n\n*Generative AI Red-teaming & Assessment Kit*\n\n`garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things.\n\n`garak` works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes.\n\n`garak`'s a free tool. We love developing it and are always interested in adding functionality to support applications. \n\n[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource."
+  },
+  {
+    "repo_name": "google-research/harness2",
+    "description": null,
+    "language": "Python",
+    "stars_today": 510,
+    "stars_total": 32638,
+    "topics": [],
+    "url": "https://github.com/google-research/harness2",
+    "readme_snippet": "<h3 align=\"center\">\n  <img src=\"assets/Harness2-wordmark.png\" alt=\"Harness²\" width=\"360\"><br>\n  Recursive Agent Harnessing for an Open World\n</h3>\n\n<p align=\"center\">\n  <a href=\"https://arxiv.org/pdf/2610.14224\"><img src=\"https://img.shields.io/badge/Paper-arXiv-EA4335?logo=arxiv&logoColor=white\" alt=\"Paper\"></a>\n  <a href=\"https://harness2.github.io\"><img src=\"https://img.shields.io/badge/Website-harness2.github.io-4285F4?logo=googlechrome&logoColor=white\" alt=\"Website\"></a>\n  <a href=\"docs/BENCHMARKS.md\"><img src=\"https://img.shields.io/badge/Docs-Benchmark%20guides-FBBC04\" alt=\"Benchmark guides\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-Apache%202.0-34A853\" alt=\"License\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"docs/BENCHMARKS.md#jobbench\">\n    <img src=\"as"
+  },
+  {
+    "repo_name": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "language": "Go",
+    "stars_today": 63,
+    "stars_total": 60124,
+    "topics": [
+      "agent",
+      "code-review",
+      "code-review-assistant",
+      "harness",
+      "repository-level-context",
+      "agent-skills"
+    ],
+    "url": "https://github.com/alibaba/open-code-review",
+    "readme_snippet": "<div align=\"center\">\n  <a href=\"https://open-codereview.ai\">\n    <img src=\"imgs/logo-core.svg\" alt=\"OpenCodeReview logo\" width=\"180\" />\n  </a>\n  <h1>OpenCodeReview</h1>\n</div>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/41087?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-41087\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <img src=\"https://trendshift.io/api/badge/repositories/41087\" alt=\"alibaba%2Fopen-code-review | Trendshift\" style=\"width: 280px; height: 60px;\" width=\"280\" height=\"60\" />\n  </a>\n</p>\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/41087\" target=\"_blank\">\n    <img src=\"https://trendshift.io/api/badge/trendshift/repositories/41087/weekly\" alt=\"alibaba%2Fopen-code-review | Trendshift\" style=\"width:"
+  },
+  {
+    "repo_name": "openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "language": "TypeScript",
+    "stars_today": 1089,
+    "stars_total": 5214,
+    "topics": [
+      "agents",
+      "llm",
+      "ai",
+      "sast",
+      "security",
+      "cybersecurity",
+      "hacking",
+      "pentest"
+    ],
+    "url": "https://github.com/openhackai/OpenHack",
+    "readme_snippet": "# OpenHack\n\n<p align=\"center\">\n <a href=\"https://www.star-history.com/openhackai/openhack\">\n  <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank\" /><img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank\" /></picture> <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending\" /><img alt=\"GitHub Trending Reposito"
+  },
+  {
+    "repo_name": "MengTo/Skills",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "language": "HTML",
+    "stars_today": 920,
+    "stars_total": 13302,
+    "topics": [],
+    "url": "https://github.com/MengTo/Skills",
+    "readme_snippet": "# Agent Skills\n\nThese are the skills I open sourced from my landing pages, games and films. Give a linked `SKILL.md` to Codex, Claude Code or Cursor with the page or scene you want to build.\n\nAt [DesignCode](https://designcode.io), I teach courses on using AI tools to build apps and games.\n\n![Exuvia in the rain and Folvra’s coin handoff above Saltmere’s coastal atlas and the Cloud Pass motorbike ride](assets/landing-page-skills.gif)\n\n## Skills from the cover\n\n| Try the page | How I made it | Open-source skills |\n| --- | --- | --- |\n| [Exuvia](https://threeui.com/exuvia) | I used GPT-6.2 Astra on Extra High to code a 3D robot that follows the cursor and scans the interface. Rain collects on the glass buttons and drips off. | [Project Scan UI](agent-skills/web-design/project-scan-ui/SKILL.md"
+  },
+  {
+    "repo_name": "1jehuang/jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "language": "Rust",
+    "stars_today": 338,
+    "stars_total": 23807,
+    "topics": [
+      "ai",
+      "claude",
+      "cli",
+      "coding-agent",
+      "llm",
+      "mcp",
+      "openai",
+      "rust",
+      "terminal",
+      "tui",
+      "ai-agent",
+      "ai-coding-agent"
+    ],
+    "url": "https://github.com/1jehuang/jcode",
+    "readme_snippet": "<div align=\"center\">\n\n<p>\n<a href=\"https://trendshift.io/repositories/25042?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-25042\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/25042\" alt=\"1jehuang/jcode | Trendshift\" width=\"250\" height=\"55\"></a>\n</p>\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/jcode-mark-dark.png\">\n  <img src=\"assets/brand/jcode-mark.png\" alt=\"jcode drafted torus logo\" width=\"160\">\n</picture>\n\n# jcode\n\n<p>\n  <strong>High-performance coding agents.</strong><br>\n  Run agents in parallel with one shared background process.\n</p>\n\n[![Last Commit](https://img.shields.io/github/last-commit/1jehuang/jcode/master?style=flat-square&logo=github)](https://github.co"
+  },
+  {
+    "repo_name": "twbs/bootstrap",
+    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+    "language": "JavaScript",
+    "stars_today": 22,
+    "stars_total": 175484,
+    "topics": [
+      "css",
+      "bootstrap",
+      "javascript",
+      "html",
+      "scss",
+      "css-framework",
+      "sass"
+    ],
+    "url": "https://github.com/twbs/bootstrap",
+    "readme_snippet": "<p align=\"center\">\n  <a href=\"https://getbootstrap.com/\">\n    <img src=\"site/static/docs/%5Bversion%5D/assets/brand/bootstrap-logo.svg\" alt=\"Bootstrap logo\" width=\"200\">\n  </a>\n</p>\n\n<h3 align=\"center\">Bootstrap</h3>\n\n<p align=\"center\">\n  Sleek, intuitive, and powerful front-end framework for faster and easier web development.\n  <br>\n  <a href=\"https://getbootstrap.com/docs/6.0/\"><strong>Explore Bootstrap docs »</strong></a>\n  <br>\n  <br>\n  <a href=\"https://github.com/twbs/bootstrap/issues/new?assignees=-&labels=bug&template=bug_report.yml\">Report bug</a>\n  ·\n  <a href=\"https://github.com/twbs/bootstrap/issues/new?assignees=&labels=feature&template=feature_request.yml\">Request feature</a>\n  ·\n  <a href=\"https://blog.getbootstrap.com/\">Blog</a>\n</p>\n\n## Bootstrap 6\n\nOur default branch is fo"
+  },
+  {
+    "repo_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "stars_today": 432,
+    "stars_total": 167657,
+    "topics": [
+      "ai-skills",
+      "antigravity",
+      "claude",
+      "claude-code",
+      "command-line",
+      "copilot",
+      "cursor-ai",
+      "html5",
+      "kiro",
+      "landing-page",
+      "mobile-ui",
+      "react",
+      "tailwindcss",
+      "ui-design",
+      "uikit",
+      "windsurf-ai",
+      "codex",
+      "qoder",
+      "trae"
+    ],
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "readme_snippet": "# [UI UX Pro Max](https://uupm.cc)\n\n<p align=\"center\">\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md\">🇦🇿 Azərbaycanca</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ar.md\">🇸🇦 العربية</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md\">🇮🇩 Bahasa Indonesia</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ja.md\">🇯🇵 日本語</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ko.md\">🇰🇷 한국어</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.vi.md\">🇻🇳 Tiếng Việt</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.m"
+  },
+  {
+    "repo_name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars_today": 802,
+    "stars_total": 13419,
+    "topics": [
+      "local-first",
+      "notetaking",
+      "open-source",
+      "rust",
+      "typescript",
+      "ai-notetaker",
+      "byok",
+      "gpui",
+      "mcp",
+      "meeting-notes",
+      "privacy",
+      "sqlite",
+      "whisper"
+    ],
+    "url": "https://github.com/fastrepl/anarlog",
+    "readme_snippet": "<div align=\"center\">\n\n<img width=\"110\" src=\"apps/desktop/packaging/icons/stable/128x128@2x.png\" alt=\"anarlog icon\" />\n\n<h1>anarlog</h1>\n\n<p><b>The local-first, open-source AI notepad for meetings.</b></p>\n\n<p>\n    <a href=\"https://anarlog.so\">Website</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/download\">Download</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://docs.anarlog.so\">Docs</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/eu\">EU &amp; GDPR</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/security\">Security</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/discord\">Discord</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://www.reddit.com/r/anarlog/\">r/anarlog</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://x.com/anarlogapp\">@anarlogapp</a>\n  </p>\n\n<p>\n    <a href=\"https://githu"
+  },
+  {
+    "repo_name": "earendil-works/pi",
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "language": "TypeScript",
+    "stars_today": 321,
+    "stars_total": 128675,
+    "topics": [],
+    "url": "https://github.com/earendil-works/pi",
+    "readme_snippet": "<p align=\"center\">\n  <a href=\"https://pi.dev\">\n    <img alt=\"pi logo\" src=\"https://pi.dev/logo-auto.svg\" width=\"128\">\n  </a>\n</p>\n<p align=\"center\">\n  <a href=\"https://discord.com/invite/3cU7Bz4UPx\"><img alt=\"Discord\" src=\"https://img.shields.io/badge/discord-community-5865F2?style=flat-square&logo=discord&logoColor=white\" /></a>\n  <a href=\"https://www.npmjs.com/package/@earendil-works/pi-coding-agent\"><img alt=\"npm\" src=\"https://img.shields.io/npm/v/@earendil-works/pi-coding-agent?style=flat-square\" /></a>\n</p>\n\n> New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See [CONTRIBUTING.md](CONTRIBUTING.md).\n\n# Pi\n\nPi is a minimal, extensible agent harness that you can make your own.\n\nAdapt Pi to your workflows, not the other way a"
+  },
+  {
+    "repo_name": "Jakubantalik/transitions.dev",
+    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "language": "HTML",
+    "stars_today": 127,
+    "stars_total": 7609,
+    "topics": [
+      "design",
+      "motion",
+      "product",
+      "ui-design",
+      "ux",
+      "ux-design",
+      "skill",
+      "motionskill"
+    ],
+    "url": "https://github.com/Jakubantalik/transitions.dev",
+    "readme_snippet": "# Transitions.dev\n\nTransitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each.\n\nLive site: https://transitions.dev/\n\n## Transitions\n\n| # | Name | What it shows |\n|---|------|---------------|\n| 1 | **Card resize** | Smooth card resize transition. |\n| 2 | **Number pop-in** | Digit flip with blur and stagger. |\n| 3 | **Notification badge** | Diagonal slide with spring pop-in. |\n| 4 | **Text states swap** | Text swap transition with blur. |\n| 5 | **Menu dropdown** | Origin-aware open / close transition. |\n| 6 | **Modal open / close** | Modal transition with scale. |\n| 7 | **Panel reveal** | Panel open / close transition. |\n| 8 | **Page side-by-side** | F"
+  },
+  {
+    "repo_name": "vitejs/vite",
+    "description": "Next generation frontend tooling. It's fast!",
+    "language": "TypeScript",
+    "stars_today": 42,
+    "stars_total": 84866,
+    "topics": [
+      "vite",
+      "hmr",
+      "frontend",
+      "build-tool",
+      "dev-server"
+    ],
+    "url": "https://github.com/vitejs/vite",
+    "readme_snippet": "<p align=\"center\">\n  <br>\n  <br>\n  <a href=\"https://vite.dev\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://vite.dev/vite-light.svg\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://vite.dev/vite-dark.svg\">\n      <img alt=\"vite logo\" src=\"https://vite.dev/vite-dark.svg\" height=\"60\">\n    </picture>\n  </a>\n  <br>\n  <br>\n</p>\n<br/>\n<p align=\"center\">\n  <a href=\"https://npmjs.com/package/vite\"><img src=\"https://img.shields.io/npm/v/vite.svg\" alt=\"npm package\"></a>\n  <a href=\"https://nodejs.org/en/about/previous-releases\"><img src=\"https://img.shields.io/node/v/vite.svg\" alt=\"node compatibility\"></a>\n  <a href=\"https://github.com/vitejs/vite/actions/workflows/ci.yml\"><img src=\"https://github.com/vi"
+  },
+  {
+    "repo_name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars_today": 1949,
+    "stars_total": 10792,
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "launch-video",
+      "motion-design",
+      "remotion"
+    ],
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "readme_snippet": "<h1 align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4\">\n    <img src=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif\" alt=\"Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.\" width=\"752\">\n  </a>\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4\"><b>Watch with sound</b></a> · 60 seconds · 1080p60 ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.en.vtt\">Captions</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.credits.md\">Credits</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/Leonxlnx\"><img src=\".github/sponso"
+  },
+  {
+    "repo_name": "hacksider/Deep-Live-Cam",
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "language": "Python",
+    "stars_today": 417,
+    "stars_total": 100919,
+    "topics": [
+      "ai-face",
+      "deepfake",
+      "video-deepfake",
+      "deepfake-webcam",
+      "fake-webcam",
+      "realtime-deepfake",
+      "realtime-face-changer",
+      "faceswap",
+      "webcam",
+      "ai-deep-fake",
+      "ai-webcam",
+      "ai",
+      "artificial-intelligence",
+      "webcamera",
+      "deep-fake",
+      "real-time-deepfake",
+      "gan",
+      "realtime"
+    ],
+    "url": "https://github.com/hacksider/Deep-Live-Cam",
+    "readme_snippet": "<h1 align=\"center\">Deep-Live-Cam 2.2</h1>\n\n<p align=\"center\">\n  Real-time face swap and video deepfake with a single click and only a single image.\n</p>\n\n<p align=\"center\">\n<a href=\"https://trendshift.io/repositories/11395\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/11395\" alt=\"hacksider%2FDeep-Live-Cam | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"media/demo.gif\" alt=\"Demo GIF\" width=\"800\">\n</p>\n\n##  Disclaimer\n\nThis deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design.\n\nWe are aware of the potential for unethical applications and ar"
+  }
+]
