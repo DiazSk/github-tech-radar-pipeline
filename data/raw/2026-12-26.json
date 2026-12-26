@@ -1,0 +1,281 @@
+[
+  {
+    "repo_name": "ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "language": "Dart",
+    "stars_today": 2375,
+    "stars_total": 78372,
+    "topics": [
+      "ai-agent",
+      "android",
+      "android-app",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-tui",
+      "flutter",
+      "llm",
+      "dsh-plugin"
+    ],
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "readme_snippet": "<p align=\"center\">\n  <b>English</b> · <a href=\"README.zh.md\">简体中文</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.ru.md\">Русский</a> · <a href=\"README.ko.md\">한국어</a> · <a href=\"README.es.md\">Español</a>\n</p>\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/hero-en-dark.webp\">\n    <img src=\"docs/assets/hero-en-light.webp\" alt=\"DSH Go: Your AI agents, in your pocket\" width=\"100%\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  A community client for DeepSeek Harness and other coding agents, on <b>Android · iOS · HarmonyOS · Windows · macOS · Linux</b> (<a href=\"docs/guide/README.md\">user guide</a> · <a href=\"docs/architecture.md\">architecture</a>).\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/ccch1mneyyy/dsh-go/releases/latest\"><i"
+  },
+  {
+    "repo_name": "google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "language": "JavaScript",
+    "stars_today": 870,
+    "stars_total": 10344,
+    "topics": [],
+    "url": "https://github.com/google-gemini/demolab",
+    "readme_snippet": "# Gemini DemoLab\n\nA library of creative, frontend, and experimental agent skills from the Gemini team.\n\n## About\n\n[Skills](https://agentskills.io/) are a lightweight, open technique for giving\nyour coding agent reusable craft, design direction, and workflow guidance right\nwhen a task needs them - without bloating every prompt.\n\nThis repository hosts skills built and tested by the Gemini team for designing\nand building standout apps, web interfaces, and interactive demos.\n\n## Skills in this repo\n\n| Skill | Description |\n| :--- | :--- |\n| [`deep-research`](skills/deep-research) | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. |\n| [`gemini-frontend-design`](skills/gemini-front"
+  },
+  {
+    "repo_name": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "language": "Go",
+    "stars_today": 469,
+    "stars_total": 61370,
+    "topics": [
+      "agent",
+      "code-review",
+      "code-review-assistant",
+      "harness",
+      "repository-level-context",
+      "agent-skills"
+    ],
+    "url": "https://github.com/alibaba/open-code-review",
+    "readme_snippet": "<div align=\"center\">\n  <a href=\"https://open-codereview.ai\">\n    <img src=\"imgs/logo-core.svg\" alt=\"OpenCodeReview logo\" width=\"180\" />\n  </a>\n  <h1>OpenCodeReview</h1>\n</div>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/41087?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-41087\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <img src=\"https://trendshift.io/api/badge/repositories/41087\" alt=\"alibaba%2Fopen-code-review | Trendshift\" style=\"width: 280px; height: 60px;\" width=\"280\" height=\"60\" />\n  </a>\n</p>\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/41087\" target=\"_blank\">\n    <img src=\"https://trendshift.io/api/badge/trendshift/repositories/41087/weekly\" alt=\"alibaba%2Fopen-code-review | Trendshift\" style=\"width:"
+  },
+  {
+    "repo_name": "mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "language": "Python",
+    "stars_today": 69,
+    "stars_total": 30400,
+    "topics": [
+      "machine-learning",
+      "ai",
+      "mlflow",
+      "apache-spark",
+      "model-management",
+      "agentops",
+      "agents",
+      "evaluation",
+      "langchain",
+      "llm-evaluation",
+      "llmops",
+      "observability",
+      "open-source",
+      "openai",
+      "prompt-engineering",
+      "ai-governance",
+      "mlops",
+      "llm-observability",
+      "self-hosted",
+      "tracing"
+    ],
+    "url": "https://github.com/mlflow/mlflow",
+    "readme_snippet": "<h1 align=\"center\" style=\"border-bottom: none\">\n    <a href=\"https://mlflow.org/\">\n        <img alt=\"MLflow logo\" src=\"https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/logo.svg\" width=\"200\" />\n    </a>\n</h1>\n<h2 align=\"center\" style=\"border-bottom: none\">The Open Source AI Engineering Platform for Agents, LLMs & Models</h2>\n\nMLflow is the largest open source **AI engineering platform for agents, LLMs, and ML models**. MLflow enables teams of all sizes to [debug](https://mlflow.org/llm-tracing),\n[evaluate](https://mlflow.org/llm-evaluation), [monitor](https://mlflow.org/ai-monitoring), and [optimize](https://mlflow.org/prompt-optimization) production-quality AI applications while\ncontrolling costs and managing access to models and data. With over **60 million monthly"
+  },
+  {
+    "repo_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "stars_today": 1962,
+    "stars_total": 172046,
+    "topics": [
+      "ai-skills",
+      "antigravity",
+      "claude",
+      "claude-code",
+      "command-line",
+      "copilot",
+      "cursor-ai",
+      "html5",
+      "kiro",
+      "landing-page",
+      "mobile-ui",
+      "react",
+      "tailwindcss",
+      "ui-design",
+      "uikit",
+      "windsurf-ai",
+      "codex",
+      "qoder",
+      "trae"
+    ],
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "readme_snippet": "# [UI UX Pro Max](https://uupm.cc)\n\n<p align=\"center\">\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md\">🇦🇿 Azərbaycanca</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ar.md\">🇸🇦 العربية</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md\">🇮🇩 Bahasa Indonesia</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ja.md\">🇯🇵 日本語</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ko.md\">🇰🇷 한국어</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.vi.md\">🇻🇳 Tiếng Việt</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.m"
+  },
+  {
+    "repo_name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "stars_today": 1504,
+    "stars_total": 11873,
+    "topics": [],
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "readme_snippet": "<div align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png\" alt=\"Reverse API Engineer Banner\">\n  <br><br>\n  <a href=\"https://pypi.org/project/reverse-api-engineer/\"><img src=\"https://img.shields.io/pypi/v/reverse-api-engineer?style=flat&color=e50d75&labelColor=1f1f1f\" alt=\"PyPI\"></a>\n  <a href=\"https://www.python.org/downloads/\"><img src=\"https://img.shields.io/badge/python-3.11+-e50d75?style=flat&labelColor=1f1f1f\" alt=\"Python\"></a>\n  <a href=\"https://opensource.org/licenses/MIT\"><img src=\"https://img.shields.io/badge/license-MIT-e50d75?style=flat&labelColor=1f1f1f\" alt=\"License\"></a>\n  <br>\n\n[![Greptile: The War on Bugs](https://www.greptile.com/badge.svg)](https://www.greptile.com/?utm_source=oss_badge&utm_medium="
+  },
+  {
+    "repo_name": "Gamer92000/echo-dot-assist",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "language": "C",
+    "stars_today": 281,
+    "stars_total": 3849,
+    "topics": [
+      "assist",
+      "echo-dot",
+      "esphome-api",
+      "home-assistant",
+      "music-assistant",
+      "sendspin",
+      "voice-assistant"
+    ],
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "readme_snippet": "# echo-dot-assist\n\n**Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.**\n\nThe Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across\nthe room and over its own music. Only Alexa goes. In its place runs `hassmic`, a small daemon that Home Assistant finds\nas an ESPHome device, with no YAML and no add-on.\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/img/overview-dark.svg\">\n  <img alt=\"Inside the Echo, Amazon's microphones, audio front end and wake word engine stay. hassmic replaces the Alexa client and talks to Home Assistant, Music Assistant and Bluetooth devices. A firewall keeps the Amazon cloud out.\" src=\"docs/img/overview-light.svg\">\n</picture>\n\n> [!CAUTION]\n> **Vibe"
+  },
+  {
+    "repo_name": "ccch1mneyyy/dsh-TUI",
+    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "language": "TypeScript",
+    "stars_today": 83,
+    "stars_total": 9741,
+    "topics": [
+      "claude-code",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness",
+      "dsh-plugin",
+      "ink",
+      "react",
+      "terminal",
+      "tui"
+    ],
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "readme_snippet": "<p align=\"center\">\n  <strong>English</strong> · <a href=\"README_ZH.md\">简体中文</a> · <a href=\"docs/README.md\">Docs</a> · <a href=\"https://github.com/ccch1mneyyy/dsh-TUI/releases\">Releases</a>\n</p>\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme/hero-en-dark.webp\">\n    <img src=\"docs/assets/readme/hero-en-light.webp\" alt=\"dsh-TUI: A craft terminal UI for DeepSeek Harness\" width=\"100%\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/@deepseek-harness-tui/dsh-tui\"><img alt=\"npm\" src=\"https://img.shields.io/npm/v/@deepseek-harness-tui/dsh-tui?style=flat-square&color=4b6fff&labelColor=263146\"></a>\n  <a href=\"https://github.com/ccch1mneyyy/dsh-TUI/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.c"
+  },
+  {
+    "repo_name": "pydantic/monty",
+    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "language": "Rust",
+    "stars_today": 294,
+    "stars_total": 10309,
+    "topics": [
+      "python",
+      "rust",
+      "sandbox",
+      "sandboxing"
+    ],
+    "url": "https://github.com/pydantic/monty",
+    "readme_snippet": "<div align=\"center\">\n  <h1>Monty</h1>\n</div>\n<div align=\"center\">\n  <h3>A secure Python sandbox, written in Rust, for code written by AI.</h3>\n</div>\n<div align=\"center\">\n  <a href=\"https://github.com/pydantic/monty/actions/workflows/ci.yml?query=branch%3Amain\"><img src=\"https://github.com/pydantic/monty/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <a href=\"https://codspeed.io/pydantic/monty?utm_source=badge\"><img src=\"https://img.shields.io/badge/CodSpeed-Performance%20Tracked-blue?logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNOCAwTDAgOEw4IDE2TDE2IDhMOCAwWiIgZmlsbD0id2hpdGUiLz48L3N2Zz4=\" alt=\"Codspeed\"></a>\n  <a href=\"https://codecov.io/gh/pydantic/monty\"><im"
+  },
+  {
+    "repo_name": "armanlife/arman-vpn-client",
+    "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+    "language": "Go",
+    "stars_today": 340,
+    "stars_total": 2604,
+    "topics": [
+      "android-vpn",
+      "free-to-use",
+      "vpn-client",
+      "fastly",
+      "firefox-vpn",
+      "unofficial",
+      "masque",
+      "vpn"
+    ],
+    "url": "https://github.com/armanlife/arman-vpn-client",
+    "readme_snippet": "<div align=\"center\">\n\n**🇺🇸 English** &nbsp;/&nbsp; [🇨🇳 简体中文](docs/readme/README_zh.md) &nbsp;/&nbsp; [🇷🇺 Русский](docs/readme/README_ru.md) &nbsp;/&nbsp; [🇮🇷 فارسی](docs/readme/README_fa.md)\n\n</div>\n<br>\n\n<p align=\"center\"><img src=\"docs/images/logo.png\" width=\"128\" alt=\"Arman VPN\"></p>\n\n<h1 align=\"center\">Arman VPN</h1>\n\n<p align=\"center\"><b>Unofficial project.</b> Arman VPN is an independent project. It is not made, owned, sponsored, or endorsed by Mozilla, and is not affiliated with Mozilla in any way. See the <a href=\"#disclaimer\">disclaimer</a>.</p>\n\n<div align=\"center\">\n\n[![Downloads](https://img.shields.io/github/downloads/armanlife/arman-vpn-client/total?style=flat-square&logo=github&label=Downloads)](https://github.com/armanlife/arman-vpn-client/releases)\n[![Last Version](https://"
+  },
+  {
+    "repo_name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "stars_today": 354,
+    "stars_total": 26216,
+    "topics": [
+      "agents",
+      "generative-ui",
+      "ai",
+      "agent",
+      "javascript",
+      "llm",
+      "ag-ui",
+      "langchain",
+      "mastra",
+      "react"
+    ],
+    "url": "https://github.com/thesysdev/openui",
+    "readme_snippet": "<div align=\"center\">\n\n<a href=\"https://www.burnthechat.com/?utm_source=github&utm_medium=readme&utm_campaign=burn_the_chat\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img\n    src=\"./assets/burn-the-chat-strip.png\"\n    alt=\"Burn The Chat. Join the OpenUI Buildathon.\"\n    width=\"100%\"\n  >\n</a>\n\n<a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img \n    src=\"./assets/banner.png\" \n    alt=\"OpenUI - The Open Standard for Generative UI\" \n    width=\"100%\" \n    style=\"cursor: pointer;\"\n  >\n</a>\n\n# OpenUI - The Open Standard for Generative UI\n\n<p align=\"center\">\n  <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a>\n  <a href=\"./LICENSE\"><i"
+  },
+  {
+    "repo_name": "BerriAI/litellm",
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "language": "Python",
+    "stars_today": 271,
+    "stars_total": 66111,
+    "topics": [
+      "anthropic",
+      "langchain",
+      "llm",
+      "llmops",
+      "openai",
+      "ai-gateway",
+      "azure-openai",
+      "bedrock",
+      "gateway",
+      "openai-proxy",
+      "vertex-ai",
+      "llm-gateway",
+      "litellm",
+      "mcp-gateway",
+      "rust",
+      "rust-ai"
+    ],
+    "url": "https://github.com/BerriAI/litellm",
+    "readme_snippet": "<h1 align=\"center\">\n        🚅 LiteLLM\n    </h1>\n    <p align=\"center\">\n        <p align=\"center\">LiteLLM AI Gateway\n        </p>\n        <p align=\"center\">Open Source AI Gateway for 100+ LLMs. Self-hosted. Enterprise-ready. Call any LLM in OpenAI format.</p>\n        <p align=\"center\">\n        <a href=\"https://render.com/deploy?repo=https://github.com/BerriAI/litellm&amp;blueprintPath=litellm/deploy/render/render.yaml\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://render.com/images/deploy-to-render-button.svg\" alt=\"Deploy to Render\" height=\"40\"></a>\n        <a href=\"https://railway.com/deploy/RhvhdC?referralCode=7mRv9K&utm_medium=integration&utm_source=template&utm_campaign=generic\"><img src=\"https://railway.com/button.svg\" alt=\"Deploy on Railway\" height=\"40\"></a>\n        <a href=\"https:"
+  },
+  {
+    "repo_name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars_today": 142,
+    "stars_total": 7554,
+    "topics": [
+      "agent-skills",
+      "codex",
+      "pixel-art",
+      "sprite-generator",
+      "claude-code",
+      "grok-build",
+      "antigravity",
+      "gemini",
+      "grok"
+    ],
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "readme_snippet": "# Agent Sprite Forge\n\nLanguages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md)\n\n<p align=\"center\">\n  <img src=\"./src/banner.png\" alt=\"Agent Sprite Forge banner\" width=\"900\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/42911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-42911\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/42911\" alt=\"0x0funky%2Fagent-sprite-forge | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <strong>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</strong>\n  <br />\n  For Claude Co"
+  },
+  {
+    "repo_name": "pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "stars_today": 1281,
+    "stars_total": 112551,
+    "topics": [
+      "agent-orchestration",
+      "agents",
+      "ai",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "code",
+      "vibe-coding"
+    ],
+    "url": "https://github.com/pingdotgg/t3code",
+    "readme_snippet": "<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" />\n  </a>\n</p>\n\n<h1 align=\"center\">T3 Code</h1>\n\n<p align=\"center\">The open-source control plane for coding agents.</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes/download\"><strong>Download</strong></a> ·\n  <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> ·\n  <a href=\"https://play.google.com/store/apps/details?id=com.t3tools.t3code\">Android</a> ·\n  <a href=\"https://app.t3.codes\">Web</a> ·\n  <a href=\"./docs/README.md\">Docs</a> ·\n  <a href=\"https://discord.gg/jn4EGJjrvv\">Discord</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./.github/readme/hero.webp\" width=\"100%\" alt=\"T3 Co"
+  }
+]
